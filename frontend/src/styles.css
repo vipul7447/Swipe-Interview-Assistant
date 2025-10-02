@@ -1,0 +1,24 @@
+
+:root{--bg:#0f172a;--card:#0b1220;--muted:#9aa4b2;--accent:#7c3aed}
+*{box-sizing:border-box}
+body{font-family:Inter,ui-sans-serif,system-ui,Arial;background:#f3f4f6;color:#0f172a;margin:0;padding:0}
+.app{max-width:1100px;margin:28px auto;padding:20px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.tabs{display:flex;gap:8px}
+.tab{padding:8px 12px;border-radius:8px;cursor:pointer;background:#fff;border:1px solid #e5e7eb}
+.tab.active{background:var(--accent);color:#fff}
+.container{display:grid;grid-template-columns:1fr 360px;gap:16px}
+.card{background:#fff;padding:12px;border-radius:10px;border:1px solid #e6e7eb}
+.chat{height:520px;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
+.msg{padding:10px;border-radius:8px;max-width:80%}
+.msg.ai{background:#eef2ff;align-self:flex-start}
+.msg.user{background:#dcfce7;align-self:flex-end}
+.controls{display:flex;gap:8px;margin-top:8px}
+.candidate-list{display:flex;flex-direction:column;gap:8px}
+.candidate-item{padding:10px;border-radius:8px;border:1px solid #e5e7eb;display:flex;justify-content:space-between;align-items:center}
+.small{font-size:12px;color:var(--muted)}
+.timer{font-weight:600}
+.progress{height:10px;background:#e6e7eb;border-radius:999px;overflow:hidden}
+.progress > i{display:block;height:100%;background:linear-gradient(90deg,#60a5fa,#7c3aed)}
+.welcome{position:fixed;inset:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center}
+.modal{background:#fff;padding:18px;border-radius:10px;max-width:480px;width:100%}
