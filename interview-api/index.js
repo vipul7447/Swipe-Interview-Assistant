@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 3000;
 
 // ✅ Enable CORS for frontend
 app.use(cors({
-  origin: "http://localhost:5173", 
+  origin: "https://swipe-interview-assistant-3.onrender.com/", 
   methods: ["GET", "POST", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"]
 }));
@@ -111,5 +111,5 @@ Evaluate the answer for correctness, depth, and clarity. Give a score between 1 
 
 // ✅ Start server
 app.listen(PORT, () => {
-  console.log(`🚀 Server running on http://localhost:${PORT}`);
+  console.log(`🚀 Server running on port ${PORT}`);
 });
